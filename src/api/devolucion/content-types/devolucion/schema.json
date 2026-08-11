@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "devoluciones",
+  "info": {
+    "singularName": "devolucion",
+    "pluralName": "devoluciones",
+    "displayName": "devolucion"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "motivo": {
+      "type": "string"
+    },
+    "cantidad": {
+      "type": "integer"
+    },
+    "pedido": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::pedido.pedido"
+    }
+  }
+}

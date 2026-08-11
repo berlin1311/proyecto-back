@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "vendedores",
+  "info": {
+    "singularName": "vendedor",
+    "pluralName": "vendedores",
+    "displayName": "vendedor"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string"
+    },
+    "telefono": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "passaword": {
+      "type": "password"
+    }
+  }
+}
