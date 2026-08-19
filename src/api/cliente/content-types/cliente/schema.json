@@ -25,6 +25,9 @@
     },
     "ciudad": {
       "type": "string"
+    },
+    "barrio": {
+      "type": "text"
     }
   }
 }

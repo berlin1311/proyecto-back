@@ -483,6 +483,7 @@ export interface ApiClienteCliente extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    barrio: Schema.Attribute.Text;
     ciudad: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -599,7 +600,7 @@ export interface ApiDevolucionDevolucion extends Struct.CollectionTypeSchema {
 export interface ApiPedidoPedido extends Struct.CollectionTypeSchema {
   collectionName: 'pedidos';
   info: {
-    displayName: 'pedido';
+    displayName: 'Ventas';
     pluralName: 'pedidos';
     singularName: 'pedido';
   };
@@ -689,10 +690,14 @@ export interface ApiRutaRuta extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    barrio: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     descripcion: Schema.Attribute.String;
+    dia: Schema.Attribute.Enumeration<
+      ['lunes', 'martes ', 'miercoles', 'jueves ', 'vienes ', 'sabado']
+    >;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::ruta.ruta'> &
       Schema.Attribute.Private;

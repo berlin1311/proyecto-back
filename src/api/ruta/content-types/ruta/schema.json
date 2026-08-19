@@ -21,6 +21,20 @@
       "type": "relation",
       "relation": "oneToOne",
       "target": "api::vendedor.vendedor"
+    },
+    "dia": {
+      "type": "enumeration",
+      "enum": [
+        "lunes",
+        "martes ",
+        "miercoles",
+        "jueves ",
+        "vienes ",
+        "sabado"
+      ]
+    },
+    "barrio": {
+      "type": "string"
     }
   }
 }
